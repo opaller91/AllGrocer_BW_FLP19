@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./index.css";
 
-const budgets = ["ทั้งหมด", "50-100", "100-200", "200-300", "300+"];
+const budgets = ["ทั้งหมด","10-50", "50-100", "100-200", "200-300", "300+"];
 
 const categories = [
   "ทั้งหมด",
@@ -22,56 +22,123 @@ const categories = [
 ];
 
 const products = [
-  {
-    name: "น้ำมันปาล์ม 1 ลิตร",
-    category: "เครื่องปรุง",
-    budget: "50-100",
-    price: 55,
-    originalPrice: 62,
-    tag: "ของจำเป็น ใช้ทำอาหารทุกวัน",
-    image: "https://placehold.co/600x400/e8f5e9/006b3f?text=Cooking+Oil",
-    link: "https://www.7eleven.co.th/",
-  },
-  {
-    name: "น้ำยาล้างจาน",
-    category: "ของใช้ในครัว",
-    budget: "50-100",
-    price: 49,
-    originalPrice: 59,
-    tag: "เหมาะกับบ้านและร้านอาหาร",
-    image: "https://placehold.co/600x400/e8f5e9/006b3f?text=Dishwash",
-    link: "https://www.7eleven.co.th/",
-  },
-  {
-    name: "บรีส เอกเซล 550 มล.",
-    category: "ซักผ้า",
-    budget: "50-100",
-    price: 79,
-    originalPrice: 89,
-    tag: "ซักสะอาด ใช้ประจำบ้าน",
-    image: "https://placehold.co/600x400/e8f5e9/006b3f?text=Breeze",
-    link: "https://www.7eleven.co.th/",
-  },
-  {
-    name: "น้ำยาถูพื้นเดทตอล",
-    category: "ทำความสะอาด",
-    budget: "100-200",
-    price: 159,
-    originalPrice: 179,
-    tag: "ดูแลความสะอาดในบ้าน",
-    image: "https://placehold.co/600x400/e8f5e9/006b3f?text=Dettol",
-    link: "https://www.7eleven.co.th/",
-  },
-  {
-    name: "กระดาษทิชชู่ Scott แพ็กคุ้ม",
-    category: "แพ็กคุ้ม",
-    budget: "300+",
-    price: 349,
-    originalPrice: 399,
-    tag: "ซื้อตุน คุ้มกว่า",
-    image: "https://placehold.co/600x400/e8f5e9/006b3f?text=Scott",
-    link: "https://www.7eleven.co.th/",
-  },
+ {
+  name: "น้ำปลาแท้ ตราทิพรส 700 มล.",
+  category: "เครื่องปรุง",
+  budget: "10-50",
+  price: 29.5,
+  tag: "คู่ครัวไทย ใช้ปรุงอาหารได้ทุกเมนู",
+  image: "/images/tiparos-fishsauce.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "ผงชูรส อายิโนะโมะโต๊ะ ตราถ้วยแดง 72 กรัม",
+  category: "เครื่องปรุง",
+  budget: "10-50",
+  price: 10,
+  tag: "เพิ่มความกลมกล่อมทุกจานอาหาร",
+  image: "/images/ajinomoto.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "ผงปรุงอาหาร รสหมู ตรารสดี 155 กรัม",
+  category: "เครื่องปรุง",
+  budget: "10-50",
+  price: 27,
+  tag: "ตัวช่วยเพิ่มรสชาติเมนูโปรด",
+  image: "/images/rosdee-pork.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "น้ำปลาร้าต้มสุกปรุงรส ตราแม่บุญล้ำ 400 มล.",
+  category: "เครื่องปรุง",
+  budget: "10-50",
+  price: 31,
+  tag: "แซ่บนัว เหมาะกับเมนูอีสาน",
+  image: "/images/plara-maeboonlam.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "ซอสหอยนางรม ตราแม่ครัว 300 มล.",
+  category: "เครื่องปรุง",
+  budget: "10-50",
+  price: 38,
+  tag: "ผัดหอม อร่อย กลมกล่อม",
+  image: "/images/oyster-sauce.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "พริกขี้หนูสวนป่น ตราไร่ทิพย์ 100 กรัม",
+  category: "เครื่องปรุง",
+  budget: "10-50",
+  price: 30,
+  tag: "เพิ่มความเผ็ดจัดจ้านทุกเมนู",
+  image: "/images/chili-powder.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "แอทแทค อีซี่แฮปปี้สวีท 800 กรัม",
+  category: "ซักผ้า",
+  budget: "50-100",
+  price: 57,
+  tag: "หอมสดชื่น เหมาะกับผ้าประจำวัน",
+  image: "/images/attack-happy-sweet-800.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "แอทแทค อีซี่เซ็กซี่สวีท 800 กรัม",
+  category: "ซักผ้า",
+  budget: "50-100",
+  price: 57,
+  tag: "กลิ่นหอมติดผ้า ใช้งานทุกวัน",
+  image: "/images/attack-sexy-sweet-800.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "เปา ซุปเปอร์ซอฟท์ 900 กรัม",
+  category: "ซักผ้า",
+  budget: "50-100",
+  price: 57,
+  tag: "ผ้านุ่ม กลิ่นหอม คุ้มค่า",
+  image: "/images/pao-super-soft-900.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "ผงซักฟอกแอทแทค ชาร์มมิ่งโรมานซ์ 800 กรัม",
+  category: "ซักผ้า",
+  budget: "50-100",
+  price: 94,
+  tag: "กลิ่นหอมพรีเมียม ซักสะอาด",
+  image: "/images/attack-romance-800.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "บรีสเอกเซล 2400 กรัม",
+  category: "แพ็กคุ้ม",
+  budget: "200-300",
+  price: 229,
+  tag: "แพ็กใหญ่ ซื้อตุนคุ้มกว่า",
+  image: "/images/breeze-excel-2400.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "บรีสเอกเซลซิกเนเจอร์ ชมพู 2400 กรัม",
+  category: "แพ็กคุ้ม",
+  budget: "200-300",
+  price: 229,
+  tag: "หอมติดผ้ายาวนาน แพ็กประหยัด",
+  image: "/images/breeze-signature-pink-2400.png",
+  link: "https://www.7eleven.co.th/",
+},
+{
+  name: "แอทแทคอีซี่แฮปปี้สวีท 2500 กรัม",
+  category: "แพ็กคุ้ม",
+  budget: "100-200",
+  price: 155,
+  tag: "ขนาดใหญ่ ใช้ได้นาน คุ้มค่า",
+  image: "/images/attack-happy-sweet-2500.png",
+  link: "https://www.7eleven.co.th/",
+},
 ];
 
 export default function App() {
@@ -268,16 +335,12 @@ function FilterGroup({ title, items, selected, onSelect, suffix }) {
 function ProductCard({ product }) {
   return (
     <article className="group overflow-hidden rounded-[28px] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-      <div className="relative">
+      <div className="relative flex h-52 items-center justify-center bg-[#f8fff9] p-4">
         <img
           src={product.image}
           alt={product.name}
-          className="h-48 w-full object-cover"
+          className="max-h-full max-w-full object-contain"
         />
-
-        <div className="absolute left-3 top-3 rounded-full bg-[#c91826] px-3 py-1 text-xs font-black text-white">
-          ลดพิเศษ
-        </div>
       </div>
 
       <div className="p-4">
